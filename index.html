@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html>
+  <!-- solid_405:48-->
+  <meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Scitforte</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <meta name="author" content="CreataThemes" />
+    <!--Bootstrap Css-->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
+    <!-- Animate Css -->
+    <link rel="stylesheet" href="css/animate.min.css" />
+    <!-- Materialdesign icons Css -->
+    <link href="css/materialdesignicons.min.css" rel="stylesheet" />
+    <!-- pe-icon-7 css -->
+    <link href="css/pe-icon-7.css" rel="stylesheet" />
+    <!-- Owl Slider -->
+    <link rel="stylesheet" href="css/owl.carousel.css" />
+    <link rel="stylesheet" href="css/owl.theme.css" />
+    <link rel="stylesheet" href="css/owl.transitions.css" />
+    <!-- Custom style Css -->
+    <link href="css/style.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      #contact {
+        scroll-margin-top: 80px; /* height of your fixed navbar */
+      }
+      .logo_img {
+        width: 140px;
+        height: 140px;
+        margin: auto;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.85); /* translucent white */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 18px;
+        backdrop-filter: blur(6px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        transition: all 0.35s ease;
+      }
+
+      .logo_img img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+      }
+
+      /* Hover effect */
+      .logo_img:hover {
+        transform: translateY(-8px) scale(1.05);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+        background: rgba(255, 255, 255, 0.95);
+      }
+
+      .mad-mobile-app-section {
+        background: #0f172a;
+        color: #e5e7eb;
+        padding: 80px 0;
+      }
+
+      .mad-container {
+        max-width: 1200px;
+        margin: auto;
+        display: flex;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .mad-left-content {
+        flex: 1;
+      }
+
+      .mad-left-content h2 {
+        font-size: 36px;
+        margin-bottom: 16px;
+      }
+
+      .mad-left-content p {
+        margin-bottom: 24px;
+        color: #cbd5f5;
+        line-height: 1.6;
+      }
+
+      .mad-left-content h4 {
+        margin-bottom: 12px;
+      }
+
+      .mad-left-content ul {
+        columns: 2;
+        list-style: disc;
+        padding-left: 20px;
+      }
+
+      .mad-left-content li {
+        margin-bottom: 10px;
+      }
+
+      .mad-right-content {
+        flex: 1;
+        text-align: center;
+      }
+
+      .mad-mockup-wrapper {
+        position: relative;
+      }
+
+      .mad-mockup-wrapper img {
+        width: 800px;
+        height: auto;
+        max-width: 100%;
+        border-radius: 20px;
+        width: 280px;
+        animation: mad-float 4s ease-in-out infinite;
+        transition: opacity 0.5s ease, transform 0.5s ease;
+      }
+
+      .mad-nav-buttons {
+        margin-top: 20px;
+      }
+
+      .mad-nav-buttons span {
+        font-size: 32px;
+        cursor: pointer;
+        margin: 0 15px;
+        user-select: none;
+        color: #e5e7eb;
+      }
+
+      @keyframes mad-float {
+        0% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-15px);
+        }
+        100% {
+          transform: translateY(0);
+        }
+      }
+
+      .tech-stack-section {
+        background: #1e293b;
+        color: #e2e8f0;
+        padding: 80px 0;
+        text-align: center;
+        overflow: hidden;
+      }
+
+      .tech-stack-section h2 {
+        font-size: 36px;
+        margin-bottom: 10px;
+      }
+
+      .tech-stack-section p {
+        margin-bottom: 50px;
+        color: #cbd5e1;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      /* MARQUEE WRAPPER */
+      .tech-marquee {
+        overflow: hidden;
+        position: relative;
+      }
+
+      /* MOVING TRACK */
+      .tech-track {
+        display: flex;
+        gap: 30px;
+        width: max-content;
+        animation: scrollTech 25s linear infinite;
+      }
+
+      /* PAUSE ON HOVER */
+      .tech-marquee:hover .tech-track {
+        animation-play-state: paused;
+      }
+
+      @keyframes scrollTech {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      /* TECH CARD */
+      .tech-item {
+        background: #0f172a;
+        padding: 30px 20px;
+        border-radius: 12px;
+        width: 220px;
+        flex-shrink: 0;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .tech-item i {
+        font-size: 40px;
+        color: #a2d4e4;
+        margin-bottom: 15px;
+      }
+
+      .tech-item h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .tech-item p {
+        font-size: 14px;
+        color: #cbd5e1;
+        line-height: 1.6;
+      }
+
+      .tech-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+      }
+
+      .scitforte-why-choose {
+        background: #ffffff;
+        color: #1f2937;
+        padding: 80px 0;
+      }
+
+      .section-title h3 {
+        font-size: 32px;
+        margin-bottom: 10px;
+      }
+
+      .vr-line {
+        width: 60px;
+        height: 4px;
+        background: #375281;
+        margin: 10px auto 20px auto;
+        border-radius: 2px;
+      }
+
+      .sec-subtitle {
+        color: #4b5563;
+        max-width: 800px;
+        margin: 0 auto 40px auto;
+        line-height: 1.6;
+      }
+
+      .choose-card {
+        background: #f9fafb;
+        border-radius: 15px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        min-height: 300px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+      }
+
+      .choose-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+      }
+
+      .choose-icon {
+        font-size: 40px;
+        color: #375281;
+        margin-bottom: 20px;
+      }
+
+      .choose-card h5 {
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+
+      .choose-card p {
+        font-size: 14px;
+        color: #6b7280;
+      }
+
+      .contact-modern {
+        background: #ffffff;
+        padding: 100px 0;
+      }
+
+      .contact-wrapper {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+        align-items: center;
+      }
+
+      .contact-image img {
+        margin-top: 10px;
+        width: 100%;
+        border-radius: 6px;
+      }
+
+      .contact-content h2 {
+        font-size: 48px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        color: #000;
+      }
+
+      /* CONTACT BOX CARD */
+      .contact-box {
+        background: #ffffff;
+        border-radius: 14px;
+        padding: 42px;
+        border: 1px solid #e5e7eb;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+        transition: all 0.35s ease;
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* Soft accent line (subtle, premium) */
+      .contact-box::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        height: 4px;
+        width: 100%;
+        background: linear-gradient(90deg, #0e2964, #055274);
+        opacity: 0;
+        transition: opacity 0.35s ease;
+      }
+
+      /* Hover effect */
+      .contact-box:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+      }
+
+      .contact-box:hover::before {
+        opacity: 1;
+      }
+
+      /* FIELDS */
+      .contact-left {
+        display: flex;
+        flex-direction: column;
+        gap: 28px;
+      }
+
+      .contact-field {
+        padding-left: 14px;
+        border-left: 3px solid transparent;
+        transition: all 0.3s ease;
+      }
+
+      .contact-box:hover .contact-field {
+        border-left-color: #0f172a;
+      }
+
+      /* TEXT STYLING */
+      .contact-field label {
+        font-size: 16px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: #1e293b;
+      }
+
+      .contact-field p {
+        font-size: 15px;
+        color: #374151;
+        margin: 6px 0 0;
+        line-height: 1.7;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 900px) {
+        .contact-wrapper {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-content h2 {
+          font-size: 36px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg fixed-top custom-nav sticky">
+      <div class="container">
+        <!-- LOGO -->
+        <a class="logo navbar-brand" href="index.html">
+          <img src="images/Logo2.png" alt="" class="img-fluid logo-light" />
+          <img src="images/Logo2.png" alt="" class="img-fluid logo-dark" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-toggle="collapse"
+          data-target="#navbarCollapse"
+          aria-controls="navbarCollapse"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="mdi mdi-menu"></i>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+          <ul class="navbar-nav ml-auto navbar-center" id="mySidenav">
+            <!-- Home -->
+            <li class="nav-item active">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+
+            <!-- About Dropdown -->
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="aboutus.html">About</a>
+              <ul class="dropdown-menu">
+                <li><a href="">Who We Are</a></li>
+                <li><a href="">Vision</a></li>
+                <li><a href="">Mission</a></li>
+                <li><a href="">Core Values</a></li>
+                <li><a href="">Our Methodology</a></li>
+                <li><a href="">Why ScitForte</a></li>
+              </ul>
+            </li>
+
+            <!-- Services Dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href=""
+                id="servicesDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Services
+              </a>
+
+              <ul
+                class="dropdown-menu mega-dropdown"
+                aria-labelledby="servicesDropdown"
+              >
+                <li class="mega-left">
+                  <ul class="headings-list">
+                    <li class="heading-item">
+                      <a href="" class="heading-link"
+                        >Bespoke 4.0 Enterprise Solutions</a
+                      >
+                      <div class="submenu">
+                        <a class="submenu-item" href="">Enterprise Systems</a>
+                        <a class="submenu-item" href=""
+                          >EHS &amp; ESG Platform</a
+                        >
+                        <a class="submenu-item" href="">Data Insights</a>
+                      </div>
+                    </li>
+
+                    <li class="heading-item">
+                      <a href="" class="heading-link">AI &amp; Emerging Tech</a>
+                      <div class="submenu">
+                        <a class="submenu-item" href="">AI Solutions</a>
+                        <a class="submenu-item" href="">Generative AI</a>
+                        <a class="submenu-item" href=""
+                          >Blockchain &amp; Web3</a
+                        >
+                        <a class="submenu-item" href="">IoT Solutions</a>
+                      </div>
+                    </li>
+
+                    <li class="heading-item">
+                      <a href="" class="heading-link">Software &amp; Apps</a>
+                      <div class="submenu">
+                        <a class="submenu-item" href="">WEB App Development</a>
+                        <a class="submenu-item" href=""
+                          >Mobile App Development</a
+                        >
+                        <a class="submenu-item" href="">Bespoke Software</a>
+                        <a class="submenu-item" href="">SaaS Platforms</a>
+                      </div>
+                    </li>
+
+                    <li class="heading-item">
+                      <a href="" class="heading-link"
+                        >Creative &amp; Experience</a
+                      >
+                      <div class="submenu">
+                        <a class="submenu-item" href="#">3D &amp; XR</a>
+                        <a class="submenu-item" href="#">UX/UI Design</a>
+                        <a class="submenu-item" href="#">Digital Growth</a>
+                      </div>
+                    </li>
+
+                    <li class="heading-item">
+                      <a href="#" class="heading-link">Cloud &amp; Security</a>
+                      <div class="submenu">
+                        <a class="submenu-item" href="#">Cloud &amp; DevOps</a>
+                        <a class="submenu-item" href="#">Cybersecurity</a>
+                      </div>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Products Dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="productsDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Products
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="productsDropdown">
+                <li><a class="dropdown-item" href="">Osprey IBS</a></li>
+                <li><a class="dropdown-item" href="">Osprey HRMS</a></li>
+                <li><a class="dropdown-item" href="">Osprey Accounts</a></li>
+                <li>
+                  <a class="dropdown-item" href="#"
+                    >Osprey Project Management</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Osprey Productivity</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Osprey Performance</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">TOMCL Fattening ERP</a>
+                </li>
+                <li><a class="dropdown-item" href="">ESG</a></li>
+                <li><a class="dropdown-item" href="">REMS</a></li>
+              </ul>
+            </li>
+
+            <!-- Industries Dropdown -->
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="industriesDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Industries
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="industriesDropdown">
+                <li>
+                  <a class="dropdown-item" href="">Logistics & Supply Chain</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Healthcare & Hospitals</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Energy & Petroleum</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Education & EdTech</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Real Estate & Housing</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Financial Services</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="">Government & Defense</a>
+                </li>
+              </ul>
+            </li>
+
+            <!-- Contact -->
+            <li class="nav-item">
+              <a href="#contact" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar End -->
+
+    <!--Start Home-->
+    <section class="home-bg-color section h-100vh" id="home">
+      <div class="bg-overlay"></div>
+      <div class="home-table">
+        <div class="home-table-center">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-lg-12">
+                <div class="text-white text-center">
+                  <h1
+                    class="header_title mb-0 mt-3 text-center text-white mx-auto"
+                  >
+                    Build Bespoke Software Solutions For Your Business Growth
+                  </h1>
+                  <p class="header_subtitle text-white mx-auto mt-3 mb-0">
+                    Trusted by innovative startups and established enterprises
+                    alike, we help businesses bring their digital products to
+                    life—developing, testing, upgrading, and scaling them to
+                    ensure seamless growth and lasting success at every stage.
+                  </p>
+                  <ul class="mb-0 list-inline text-center skill_home mt-5">
+                    <li class="list-inline-item mr-0">D.H.A 7. P Karachi.</li>
+                    <li class="list-inline-item mr-0">+92 306 9771771</li>
+                    <li class="list-inline-item mr-0">info@scitforte.com</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--End Home-->
+
+    <!-- Start Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="section_title text-center">
+              <h3>
+                Our
+                <span class="font-weight-bold">Integrated AI Solutions </span>
+                to Power Your Business Growth
+              </h3>
+              <div class="vr_line mx-auto d-block"></div>
+              <p class="sec_subtitle mx-auto text-muted pt-1">
+                From strategy to execution, our AI-powered IBS unifies, CRM,
+                HRM, Payroll, Project Management, performance tracking,
+                productivity, auto tracking, Financial Intelligence and Pulse
+                Surveys in one intelligent platform. With AI-enabled ESG
+                Reporting, Campus & Hospital Management, and Real Estate
+                Management, every part of your organization operates smarter,
+                faster, and more efficiently
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- <div class="row mt-3">
+          <div class="col-lg-12">
+            <ul
+              class="text-center list-unstyled list-inline mb-0 text-capitlize work_menu"
+              id="menu-filter"
+            >
+              <li class="list-inline-item">
+                <a class="active" data-filter="*">All</a>
+              </li>
+              <li class="list-inline-item">
+                <a class="" data-filter=".seo">Seo</a>
+              </li>
+              <li class="list-inline-item">
+                <a class="" data-filter=".webdesign">Webdesign</a>
+              </li>
+              <li class="list-inline-item">
+                <a class="" data-filter=".work">Work</a>
+              </li>
+              <li class="list-inline-item">
+                <a class="" data-filter=".wordpress">Wordpress</a>
+              </li>
+            </ul>
+          </div>
+        </div> -->
+        <div class="row mt-3 work-filter">
+          <div class="col-lg-4 webdesign wordpress">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/1a.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/1.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4 class="mb-0">Integrated Business Suite (IBS)</h4>
+                  <h6 class="mb-0">AI-Powered IBS</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 seo webdesign">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/2a.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/2.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Smart ESG Reporting</h4>
+                  <h6>ESG</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 work">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/3a.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/3.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Enterprise Resource Planning</h4>
+                  <h6>Osprey</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 seo webdesign">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/5.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/5.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Visitor Management System</h4>
+                  <h6>Visimeet</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 seo work">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/6a.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/6.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Real Estate Management</h4>
+                  <h6>REMS</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 wordpress">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/4a.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/4.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Fattening ERP</h4>
+                  <h6>Agrifatt</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 wordpress">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/9.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/9.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Accounting & Inventory Management</h4>
+                  <h6>AIMS</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 wordpress">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/8a.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/8.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Health & Safety Environment</h4>
+                  <h6>HSE</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 wordpress">
+            <div class="work_img_box rounded">
+              <a class="img-zoom" href="img/work/7.png"></a>
+              <div class="work_images">
+                <img
+                  src="img/work/7.png"
+                  alt="image"
+                  class="img-fluid mx-auto d-block"
+                />
+                <div class="work_overlay">
+                  <h4>Smart Campus Management</h4>
+                  <h6>Campus Management</h6>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Work -->
+
+    <!-- Start Great People -->
+    <section class="section bg-people">
+      <div class="bg-overlay"></div>
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="section_title text-center text-white">
+              <h3>
+                Our Trusted
+                <span class="font-weight-bold"> Industry Affiliations</span>
+              </h3>
+              <div class="vr_line mx-auto d-block"></div>
+              <p class="sec_subtitle mx-auto pt-2">
+                ScitForte is affiliated with leading industry organizations,
+                including PASHA, CXO Global, and PSEB, reinforcing our
+                credibility and innovation ecosystem. These partnerships keep us
+                aligned with global best practices and emerging industry trends,
+                enabling us to deliver reliable, future-ready solutions.
+              </p>
+              <!-- <h3>SCITFORTE LEVERAGES CUTTING-EDGE TECHNOLOGY STACKS TO POWER YOUR SERVICES.</h3> -->
+            </div>
+          </div>
+        </div>
+        <div class="row mt-3 justify-content-center">
+          <div class="col-lg-2 col-md-4 col-6 mt-3">
+            <div class="logo_img">
+              <img src="img/pasha-logo.png" alt="logo-img" class="img-fluid" />
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-4 col-6 mt-3">
+            <div class="logo_img">
+              <img
+                src="img/cx-logo-removebg-preview.png"
+                alt="logo-img"
+                class="img-fluid"
+              />
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-4 col-6 mt-3">
+            <div class="logo_img">
+              <img
+                src="img/pseb-logo-removebg-preview.png"
+                alt="logo-img"
+                class="img-fluid"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- End Great People -->
+
+    <!-- MBL -->
+    <section class="mad-mobile-app-section">
+      <div class="mad-container">
+        <!-- LEFT CONTENT (STATIC) -->
+        <div class="mad-left-content">
+          <h2>Mobile App Development Services</h2>
+          <p>
+            We build powerful, intuitive, and scalable mobile applications that
+            help businesses grow and users stay engaged. Whether you're starting
+            with an idea or improving an existing product, our team delivers
+            end-to-end mobile solutions tailored to your goals and industry
+            needs.
+          </p>
+
+          <h4>Our Core Services</h4>
+          <ul>
+            <li>Product planning & concept validation</li>
+            <li>UI/UX design</li>
+            <li>Custom feature development</li>
+            <li>AI-powered mobile solutions</li>
+            <li>Native iOS & Android development</li>
+            <li>Cross-platform app development</li>
+            <li>Wearable & IoT apps</li>
+            <li>Mobile game development</li>
+            <li>Conversion & performance optimization</li>
+            <li>Maintenance, updates & technical support</li>
+            <li>QA testing & bug fixing</li>
+            <li>App deployment & launch assistance</li>
+          </ul>
+        </div>
+
+        <!-- RIGHT CONTENT (AUTO SLIDER) -->
+        <div class="mad-right-content">
+          <div class="mad-mockup-wrapper">
+            <img
+              style="size: 50px"
+              id="madMockupImage"
+              src="img/mbl/2.png"
+              alt="Mobile App Mockup"
+            />
+
+            <div class="mad-nav-buttons">
+              <span onclick="madPrevImage()">‹</span>
+              <span onclick="madNextImage()">›</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Start Client -->
+    <section class="scitforte-why-choose" id="client">
+      <div class="container">
+        <div class="section-title text-center">
+          <h3 style="color: #1e293b !important">
+            WHY CHOOSE
+            <span class="font-weight-bold">SCITFORTE</span>
+            AS YOUR SOFTWARE PARTNER?
+          </h3>
+          <div class="vr-line mx-auto d-block"></div>
+          <p class="sec-subtitle mx-auto pt-2">
+            A trusted software development company with years of expertise
+            delivering impactful solutions across industries. From ambitious
+            startups to established enterprises, our dedicated team ensures
+            every project drives bespoke innovation, sustainable growth, and
+            lasting impact. Clients rely on us to design, develop, and scale
+            digital products that align with their vision and future goals.
+          </p>
+        </div>
+
+        <div class="row mt-4">
+          <!-- Card 1 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="choose-card p-4 mt-3 text-center">
+              <i class="fas fa-users-cog choose-icon"></i>
+              <h5 class="font-weight-bold mt-3">
+                Dedicated. Focused. Reliable
+              </h5>
+              <p>
+                Experience the strength of a committed team. Our experts dive
+                deep into every detail, ensuring exceptional quality at every
+                stage.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="choose-card p-4 mt-3 text-center">
+              <i class="fas fa-bullseye choose-icon"></i>
+              <h5 class="font-weight-bold mt-3">Custom. Bespoke. Impactful</h5>
+              <p>
+                We design solutions that align perfectly with your
+                vision—leveraging the latest technologies to bring even the most
+                ambitious ideas to life.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="choose-card p-4 mt-3 text-center">
+              <i class="fas fa-arrows-alt choose-icon"></i>
+              <h5 class="font-weight-bold mt-3">
+                Adaptable. Flexible. Scalable
+              </h5>
+              <p>
+                Choose an engagement model tailored to your needs. Our flexible
+                approach ensures we align with your goals, budget, and pace.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="choose-card p-4 mt-3 text-center">
+              <i class="fas fa-stopwatch choose-icon"></i>
+              <h5 class="font-weight-bold mt-3">Agile. Efficient. On-Time</h5>
+              <p>
+                We deliver user-focused solutions quickly and
+                precisely—exceeding expectations for you, your clients, and your
+                end-users.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- End Client -->
+
+    <section class="tech-stack-section">
+      <div class="tech-container">
+        <h2>Our Technology Stack</h2>
+        <p>
+          We deliver end-to-end, intelligence-driven software solutions using
+          cutting-edge technologies.
+        </p>
+
+        <div class="tech-marquee">
+          <div class="tech-track">
+            <!-- ORIGINAL ITEMS -->
+            <div class="tech-item">
+              <i class="fas fa-pencil-ruler"></i>
+              <h4>UI & UX Design</h4>
+              <p>Intuitive interfaces and captivating designs.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-laravel"></i>
+              <h4>Laravel</h4>
+              <p>Secure and scalable backend solutions.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-react"></i>
+              <h4>React</h4>
+              <p>Fast, interactive user interfaces.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-node-js"></i>
+              <h4>Node.js</h4>
+              <p>High-performance server-side apps.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fas fa-database"></i>
+              <h4>MongoDB</h4>
+              <p>Flexible & scalable databases.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-android"></i>
+              <h4>Flutter</h4>
+              <p>Cross-platform mobile applications.</p>
+            </div>
+
+            <!-- DUPLICATE SAME ITEMS (for infinite loop) -->
+            <div class="tech-item">
+              <i class="fas fa-pencil-ruler"></i>
+              <h4>UI & UX Design</h4>
+              <p>Intuitive interfaces and captivating designs.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-laravel"></i>
+              <h4>Laravel</h4>
+              <p>Secure and scalable backend solutions.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-react"></i>
+              <h4>React</h4>
+              <p>Fast, interactive user interfaces.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-node-js"></i>
+              <h4>Node.js</h4>
+              <p>High-performance server-side apps.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fas fa-database"></i>
+              <h4>MongoDB</h4>
+              <p>Flexible & scalable databases.</p>
+            </div>
+
+            <div class="tech-item">
+              <i class="fab fa-android"></i>
+              <h4>Flutter</h4>
+              <p>Cross-platform mobile applications.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section class="contact-modern" id="contact">
+      <div class="container">
+        <!-- SECTION TITLE -->
+        <div class="section-title text-center">
+          <h3 class="font-weight-bold">Get In Touch</h3>
+          <div class="vr-line mx-auto d-block"></div>
+          <p class="sec-subtitle mx-auto text-muted pt-2">
+            Have a project or idea? Reach out to our team and let's create
+            something amazing together.
+          </p>
+        </div>
+
+        <!-- CONTENT WRAPPER -->
+        <div class="contact-wrapper">
+          <!-- LEFT IMAGE -->
+          <div class="contact-image">
+            <img src="img/contact.avif" alt="Contact Illustration" />
+          </div>
+
+          <!-- RIGHT CONTENT -->
+          <div class="contact-content">
+            <!-- <h2>Contact Us</h2> -->
+
+            <div class="contact-box">
+              <div class="contact-left">
+                <div class="contact-field">
+                  <label>Address</label>
+                  <p>
+                    Office #101, Building 91-C, 11th Jami, Commercial Street
+                    D.H.A 7, Karachi.
+                  </p>
+                </div>
+
+                <div class="contact-field">
+                  <label>Email</label>
+                  <p>info@scitforte.com</p>
+                </div>
+
+                <div class="contact-field">
+                  <label>Call</label>
+                  <p>+92 306 9771771</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Start Footer -->
+    <footer class="footer_detail">
+      <div class="container">
+        <div class="row pt-5 pb-5">
+          <div class="col-lg-12">
+            <div class="text-center footer_about">
+              <h3 class="text-white font-weight-bold mb-0">
+                Let's Transform Your Business with Scitforte
+              </h3>
+              <p class="mx-auto mt-4 mb-0">
+                We're passionate about crafting purposeful software that drives
+                meaningful impact. Join us in redefining what's possible in the
+                digital realm.
+              </p>
+            </div>
+            <!-- <div class="text-center mt-4">
+                           <button type="button" class="btn btn-outline-custom btn-rounded" data-toggle="modal" data-target="#exampleModalCenter">Let's Get!</button>
+                        </div> -->
+          </div>
+        </div>
+        <div class="row mt-3">
+          <div class="col-lg-3">
+            <h6 class="mt-3 text-white text-uppercase">About</h6>
+            <ul class="list-unstyled footer_menu_list mt-3">
+              <li>
+                <a href="#">About Scitforte</a>
+              </li>
+              <!-- <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Return Policy</a></li>
+                            <li><a href="#">Services</a></li>
+                            <li><a href="#">Sitemap</a></li> -->
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h6 class="mt-3 text-white text-uppercase">Services</h6>
+            <ul class="list-unstyled footer_menu_list mt-3">
+              <li>
+                <a href="#">IT Services</a>
+              </li>
+              <li>
+                <a href="#">Digital Marketing</a>
+              </li>
+              <!-- <li><a href="#">About</a></li>
+                            <li><a href="#">Client</a></li>
+                            <li><a href="#">Pricing</a></li> -->
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h6 class="mt-3 text-white text-uppercase">Products</h6>
+            <ul class="list-unstyled footer_menu_list mt-3">
+              <li>
+                <a href="#">IBS</a>
+              </li>
+              <li>
+                <a href="#">REMS</a>
+              </li>
+              <li>
+                <a href="#">HMS</a>
+              </li>
+              <li>
+                <a href="#">ERP</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3">
+            <h6 class="mt-3 text-white text-uppercase">Address</h6>
+            <ul class="list-unstyled footer_menu_list mt-3">
+              <li>
+                <a href="#">Office 101, Building 91-C,</a>
+              </li>
+              <li>
+                <a href="#">11th Jami Commercial Street</a>
+              </li>
+              <li>
+                <a href="#">D.H.A 7. P Karachi.</a>
+              </li>
+              <li>
+                <a href="#">Email: info@scitforte.com</a>
+              </li>
+              <li>
+                <a href="#">Phone: +92 306 9771771</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="fot_bor"></div>
+        <div class="row pt-3 pb-3">
+          <div class="col-lg-12">
+            <center>
+              <div class="float-left float_none">
+                <p class="copy-rights mb-0">
+                  <a href="#" class="font-weight-bold text-white">SCITFORTE</a>
+                  &copy;
+                  <span id="currentYear"></span>
+                  All Rights Reserved.
+                </p>
+              </div>
+            </center>
+            <!-- <div class="float-right float_none">
+                            <ul class="list-inline fot_social mb-0">
+                                <li class="list-inline-item"><a href="#" class="social-icon text-muted"><i class="mdi mdi-facebook"></i></a></li>
+                                <li class="list-inline-item"><a href="#" class="social-icon text-muted"><i class="mdi mdi-twitter"></i></a></li>
+                                <li class="list-inline-item"><a href="#" class="social-icon text-muted"><i class="mdi mdi-linkedin"></i></a></li>
+                                <li class="list-inline-item"><a href="#" class="social-icon text-muted"><i class="mdi mdi-google-plus"></i></a></li>
+                            </ul>
+                        </div> -->
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- End Footer -->
+    <!-- Back to top -->
+    <a href="#" class="back_top" style="display: inline">
+      <i class="pe-7s-up-arrow"></i>
+    </a>
+    <!-- JAVASCRIPTS -->
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/jquery.easing.min.js"></script>
+    <!-- scrollspy js -->
+    <script src="js/scrollspy.min.js"></script>
+    <!-- isotope js -->
+    <script src="js/isotope.js"></script>
+    <!-- magnific js -->
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <!-- Particles Js -->
+    <script src="js/particles.js"></script>
+    <script src="js/particles.app.js"></script>
+    <!-- isotope js -->
+    <script src="js/isotope.js"></script>
+    <!-- custom js -->
+    <script src="js/custom.js"></script>
+    <script>
+      const madImages = [
+        "img/mbl/1.png",
+        "img/mbl/2.png",
+        "img/mbl/3.png",
+        "img/mbl/4.png",
+      ];
+
+      let madIndex = 0;
+      const madMockup = document.getElementById("madMockupImage");
+
+      function madShowImage() {
+        madMockup.style.opacity = 0;
+        setTimeout(() => {
+          madMockup.src = madImages[madIndex];
+          madMockup.style.opacity = 1;
+        }, 300);
+      }
+
+      function madNextImage() {
+        madIndex = (madIndex + 1) % madImages.length;
+        madShowImage();
+      }
+
+      function madPrevImage() {
+        madIndex = (madIndex - 1 + madImages.length) % madImages.length;
+        madShowImage();
+      }
+
+      setInterval(madNextImage, 4000);
+
+      setInterval(nextImage, 4000);
+
+      document.querySelectorAll(".heading-item").forEach((item) => {
+        item.addEventListener("mouseenter", function () {
+          const submenu = this.querySelector(".submenu");
+          if (!submenu) return;
+
+          const rect = submenu.getBoundingClientRect();
+          const windowWidth = window.innerWidth;
+
+          // Flip submenu to left if overflowing right
+          if (rect.right > windowWidth) {
+            submenu.style.left = "auto";
+            submenu.style.right = "100%";
+          } else {
+            submenu.style.left = "calc(var(--mega-width) + 8px)";
+            submenu.style.right = "auto";
+          }
+        });
+      });
+    </script>
+
+    <script>
+      $(".element").each(function () {
+        var $this = $(this);
+        $this.typed({
+          strings: $this.attr("data-elements").split(","),
+          typeSpeed: 100,
+          backDelay: 3000,
+        });
+      });
+    </script>
+  </body>
+  <!-- solid_405:49-->
+</html>
